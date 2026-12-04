@@ -133,13 +133,13 @@ Versatile Full-Stack \& Systems Engineer with a B.Tech in Computer Science and d
 \cvsection{Projects}
 \begin{adjustwidth}{0.25in}{0.25in}
 
-\projectheader{Panchang Core \& JPL Ephemeris Ecosystem}{C, CALCEPH, JPL DE440, PHP ext-ffi, Python ctypes, Dart FFI}{%
+\projectheader{Panchang Core \& JPL Ephemeris Ecosystem}{C, CALCEPH, JPL DE440/DE441, PHP ext-ffi, Python ctypes, Dart FFI}{%
   \cvlink{https://github.com/jayeshmepani/panchang-core}{GitHub (Core)} \;$|$\;
   \cvlink{https://github.com/jayeshmepani/jpl-ephemeris}{GitHub (C Engine)}}
 \begin{itemize}[leftmargin=0.2in, itemsep=1pt, parsep=0pt, topsep=0pt]
-\item Architected an authentic Vedic Panchanga calculation engine powered by an independent C ephemeris engine (204 public functions, 462 constants) implementing JPL DE405/DE440, CALCEPH, Moshier, VSOP87, and ELP2000 theories.
-\item Computed Tithi, Nak\d{s}atra, Yoga, Kara\d{n}a, and 30 Muh\=urtas with 0.001 arcsecond precision, orchestrating 336 unique festival identities and 126 vrat identities across Amanta and Purnimanta calendars.
-\item Distributed zero-overhead FFI bindings and precompiled native binaries across \cvlink{https://github.com/jayeshmepani/jpl-moshier-ephemeris-php}{PHP} (ext-ffi), \cvlink{https://github.com/jayeshmepani/jpl-moshier-ephemeris-python}{Python} (ctypes), and \cvlink{https://github.com/jayeshmepani/jpl-moshier-ephemeris-dart}{Dart/Flutter} (dart:ffi).
+\item Architected a Vedic Panchanga engine powered by JME 2.1.0 (226 public C functions, 485 public constants), using JPL DE440s/DE440/DE441 via CALCEPH and Moshier, VSOP87, ELP2000, and Meeus analytical engines.
+\item Computed Tithi, Nak\d{s}atra, Yoga, Kara\d{n}a, and 30 Muh\=urtas across Amanta and Purnimanta calendars; covers 354 festival identities, 126 vrat identities, and a separate 96-category Shraddha taxonomy. Accuracy is validated by calculation family.
+\item Distributed direct FFI bindings and precompiled native binaries across \cvlink{https://github.com/jayeshmepani/jpl-moshier-ephemeris-php}{PHP} (ext-ffi), \cvlink{https://github.com/jayeshmepani/jpl-moshier-ephemeris-python}{Python} (ctypes), and \cvlink{https://github.com/jayeshmepani/jpl-moshier-ephemeris-dart}{Dart/Flutter} (dart:ffi).
 \end{itemize}
 
 \vspace{6pt}
@@ -148,8 +148,8 @@ Versatile Full-Stack \& Systems Engineer with a B.Tech in Computer Science and d
   \cvlink{https://github.com/jayeshmepani/cssforge}{GitHub}}
 \begin{itemize}[leftmargin=0.2in, itemsep=1pt, parsep=0pt, topsep=0pt]
 \item Engineered a safety-first, lossless semantic CSS refactoring engine and interactive terminal workbench in Rust (Edition 2024), published on Crates.io.
-\item Implemented 28 AST transformation rules modernizing flat legacy CSS into native nesting, Range media queries, @layer consolidation, and :is() factoring with zero declaration loss.
-\item Supported raw stylesheets and embedded style blocks within Blade, Vue, Svelte, Astro, Twig, ERB, and HTML templates.
+\item Implemented 28 AST transformation rules modernizing flat legacy CSS into native nesting, Range media queries, @layer consolidation, and :is() factoring, with semantic-preserving deduplication and pruning.
+\item Supported raw stylesheets and embedded style blocks within Blade, Vue, Svelte, Astro, Twig, ERB, Handlebars, and HTML templates.
 \end{itemize}
 
 \vspace{6pt}
@@ -158,8 +158,8 @@ Versatile Full-Stack \& Systems Engineer with a B.Tech in Computer Science and d
   \cvlink{https://github.com/jayeshmepani/indic-script-converter}{GitHub}}
 \begin{itemize}[leftmargin=0.2in, itemsep=1pt, parsep=0pt, topsep=0pt]
 \item Built a deterministic Indic transliteration suite published synchronously across 4 package registries: pub.dev (Dart), npm (JavaScript/TypeScript), PyPI (Python), and Packagist (PHP).
-\item Solved Brahmic many-to-one collapse via structured TransliterationResult envelopes and checksummed LIT1: Unicode-Tag metadata trailers.
-\item Enabled direct Devanagari $\leftrightarrow$ Gujarati conversion with first-class preservation of Vedic svara markers (Udatta, Anudatta, Svarita).
+\item Enabled exact source recovery via structured TransliterationResult envelopes and opt-in checksummed LIT1: Unicode-Tag metadata trailers.
+\item Enabled direct Devanagari $\leftrightarrow$ Gujarati conversion with Vedic svara and Gujarati Khoja signs; supports IAST-style Latin, ISO 15919 profiles, canonical IAST, Plain English, and Hunterian output.
 \end{itemize}
 
 \vspace{6pt}
@@ -168,8 +168,8 @@ Versatile Full-Stack \& Systems Engineer with a B.Tech in Computer Science and d
   \cvlink{https://github.com/jayeshmepani/HinduScriptures/}{GitHub (Web)} \;$|$\;
   \cvlink{https://github.com/jayeshmepani/hindu-scripture-apk}{GitHub (Android)}}
 \begin{itemize}[leftmargin=0.2in, itemsep=1pt, parsep=0pt, topsep=0pt]
-\item Developed a San\=atana Dharma digital repository indexing sacred literature across the Vedas, Upanishads, Bhagavad Gita, and Puranas with verse-level lexical search and Sanskrit root morphology.
-\item Integrated contextual AI scripture analysis using Google Gemini and delivered both a responsive web platform and a native Android application.
+\item Developed a San\=atana Dharma digital repository with 10,001 corpus files (9,061 JSON and 940 PDF), including Vedic literature, Itihasa, Puranas, Gitas, and devotional texts, with category/title browsing, directory and filename search, and PDF reading.
+\item Integrated a Gemini-powered AI Scholar with image queries and Google Search grounding, delivering a responsive web platform and an Android WebView companion.
 \end{itemize}
 
 \vspace{6pt}
@@ -178,16 +178,16 @@ Versatile Full-Stack \& Systems Engineer with a B.Tech in Computer Science and d
   \cvlink{https://github.com/jayeshmepani/laravel-gemini-translator}{GitHub}}
 \begin{itemize}[leftmargin=0.2in, itemsep=1pt, parsep=0pt, topsep=0pt]
 \item Built an enterprise Laravel translation engine with dual-platform concurrency: Unix \texttt{pcntl} fork workers and Windows parallel Symfony Process workers, featuring smart token chunking, automatic rate-limit backoff, and atomic file writes.
-\item Engineered a native Windows interactive TUI via C \texttt{kernel32.dll} FFI console hooks providing arrow-key navigation and multi-select prompts matching Laravel Prompts, alongside a web-based Translation Manager with script-fault detection across a 249-language catalog.
+\item Engineered a native Windows interactive TUI via optional C \texttt{kernel32.dll} FFI console hooks providing arrow-key navigation and multi-select prompts matching Laravel Prompts, alongside a web-based Translation Manager with script-fault detection using a 249-language writing-system map.
 \end{itemize}
 
 \vspace{6pt}
 
-\projectheader{Poetry Analyzer — Deep Linguistic Analysis Engine}{Python, FastAPI, PyTorch, Transformers, spaCy, Stanza, HuggingFace, Alembic}{%
+\projectheader{Poetry Analyzer — Deep Linguistic Analysis Engine}{Python 3.12, FastAPI, PyTorch, Transformers, spaCy, Stanza, Alembic}{%
   \cvlink{https://github.com/jayeshmepani/poetry-analyzer-app}{GitHub}}
 \begin{itemize}[leftmargin=0.2in, itemsep=1pt, parsep=0pt, topsep=0pt]
-\item Designed an async FastAPI backend orchestrating 1.5\,GB+ HuggingFace Transformer models, spaCy, Stanza, and Indic NLP to compute poetic meter, rhyme patterns, phonology, and semantic motifs with sub-second latency.
-\item Implemented SQLAlchemy ORM connection pooling for SQLite, PostgreSQL, and MySQL, with Alembic schema migrations.
+\item Designed a Python 3.12 FastAPI backend with configurable Hugging Face Transformers, PyTorch, spaCy, Stanza, and Indic NLP to analyze poetic meter, rhyme, phonology, sentiment, and semantic motifs.
+\item Implemented SQLAlchemy database support for SQLite, PostgreSQL, and MySQL/MariaDB with backend-specific pooling and Alembic migrations.
 \end{itemize}
 
 \vspace{6pt}
